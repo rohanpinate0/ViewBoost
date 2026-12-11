@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090817"><meta name="description" content="ViewBoost — genuine video discovery for creators.">
+<title>ViewBoost — Video Discovery</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head><body>
+<header class="topbar"><a class="brand" href="#"><b class="brandmark">V</b>View<span>Boost</span></a>
+<nav><a href="#discover">Discover</a><a href="#submit">Submit video</a><a href="#account">Dashboard</a></nav>
+<div class="auth"><button class="ghost" id="loginOpen">Log in</button><button class="primary small" id="signupOpen">Get started</button><button class="ghost hidden" id="logoutBtn">Log out</button></div></header>
+<main>
+<section class="hero"><div class="eyebrow">✦ CREATOR DISCOVERY PLATFORM</div><h1>Good videos deserve<br><span>to be discovered.</span></h1>
+<p>Explore interesting videos and introduce your own work to a wider community. Real discovery, without fake views or engagement promises.</p>
+<div class="hero-actions"><a class="primary" href="#discover">Explore videos ↗</a><a class="secondary" href="#submit">Submit your video</a></div>
+<div class="trust"><span>✓ Creator submissions</span><span>✓ Human-led discovery</span><span>✓ Transparent review</span></div></section>
+<section class="stats"><div><strong>Discover</strong><small>Curated video links</small></div><div><strong>Submit</strong><small>Share your latest work</small></div><div><strong>Connect</strong><small>Meet new audiences</small></div></section>
+<section class="section" id="discover"><div class="section-head"><div><div class="eyebrow">THE COMMUNITY</div><h2>Explore videos</h2><p>Browse approved creator submissions.</p></div><button class="secondary" id="refreshBtn">↻ Refresh</button></div><div id="videoGrid" class="video-grid"><div class="empty">Connect Supabase to load approved videos.</div></div></section>
+<section class="section submit-section" id="submit"><div><div class="eyebrow">FOR CREATORS</div><h2>Put your work<br>in the spotlight.</h2><p>Submit a public YouTube link for review. Approval adds it to this discovery directory; it does not guarantee views, watch time, likes, subscribers or rankings.</p></div>
+<form id="campaignForm" class="panel"><label>Video title<input name="title" required maxlength="120" placeholder="Give your video a clear title"></label><label>YouTube video URL<input name="video_url" type="url" required placeholder="https://www.youtube.com/watch?v=..."></label><label>Short description<textarea name="description" rows="3" maxlength="500" placeholder="What should viewers know?"></textarea></label><button class="primary full" type="submit">Submit for review</button><p class="form-note" id="campaignMessage">Log in to submit a video.</p></form></section>
+<section class="section" id="account"><div class="eyebrow">YOUR SPACE</div><h2>Creator dashboard</h2><div class="panel account-panel" id="accountPanel">Log in to see your Viewer ID and submission status.</div></section>
+</main><footer><a class="brand" href="#"><b class="brandmark">V</b>View<span>Boost</span></a><small>Independent video discovery. Not affiliated with YouTube. YouTube is a trademark of Google LLC.</small></footer>
+<div class="modal hidden" id="authModal"><form class="panel modal-card" id="authForm"><button type="button" class="close" id="modalClose">×</button><div class="eyebrow" id="authEyebrow">WELCOME TO VIEWBOOST</div><h2 id="authTitle">Create your account</h2><label id="nameWrap">Full name<input name="full_name" maxlength="80" placeholder="Your name"></label><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Password<input name="password" type="password" required minlength="8" placeholder="At least 8 characters"></label><button class="primary full" id="authSubmit" type="submit">Create account</button><p class="form-note" id="authMessage">Email confirmation may be required.</p><button type="button" class="text-button" id="switchAuth">Already have an account? Log in</button></form></div>
+<script src="app.js"></script></body></html>
